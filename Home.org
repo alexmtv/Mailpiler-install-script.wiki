@@ -1,0 +1,19 @@
+Welcome to the Mailpiler-install-script wiki!
+
+This script based on official documentation and on this docker build https://github.com/heri16/docker-piler-mail 
+
+** ** ** Dependencies
+
+PHP 5.3+ (i suggest 5.6+)
+
+
+|Package|Centos7|Debian8|
+|openssl|openssl|six|
+|mysql|mysql|six|
+|sphinx search|http://sphinxsearch.com/files/sphinx-2.2.11-1.rhel7.x86_64.rpm|six|
+|tre|tre|six|
+|libzip|libzip|six|
+|mpstat utility|sysstat|six|
+|python with mysqldb support|mysql-connector-python|python-mysqldb|
+|tre|tre|six|
+|tre|tre|six|
